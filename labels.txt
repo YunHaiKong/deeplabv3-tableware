@@ -1,0 +1,6 @@
+__ignore__
+_background_
+筷子
+勺子
+纸巾
+牙签
