@@ -19,17 +19,6 @@
 | MobileNet | 16/16          | 70.81%     | [google drive](https://drive.google.com/open?id=1G9mWafUAj09P4KvGSRVzIsV_U5OqFLdt) |
 | DRN       | 16/16          | 78.87%     | [google drive](https://drive.google.com/open?id=131gZN_dKEXO79NknIQazPJ-4UmRrZAfI) |
 
-## 快速开始
-
-
-
-| Backbone  | train/eval os  |mIoU in val |Pretrained Model|
-| :-------- | :------------: |:---------: |:--------------:|
-| ResNet    | 16/16          | 78.43%     | [google drive](https://drive.google.com/open?id=1NwcwlWqA-0HqAPk3dSNNPipGMF0iS0Zu) |
-| MobileNet | 16/16          | 70.81%     | [google drive](https://drive.google.com/open?id=1G9mWafUAj09P4KvGSRVzIsV_U5OqFLdt) |
-| DRN       | 16/16          | 78.87%     | [google drive](https://drive.google.com/open?id=131gZN_dKEXO79NknIQazPJ-4UmRrZAfI) |
-
-
 
 ### 项目介绍
 
@@ -121,6 +110,8 @@ python train.py --help
 3. 上传图像进行语义分割，查看分割结果和统计信息
 
 ### Web界面功能
+
+<img width="969" height="1804" alt="image" src="https://github.com/user-attachments/assets/61609653-bf26-4d1b-a314-5bcf8d82dadb" />
 
 - ✅ 图像上传和实时分割
 - ✅ 三视图显示：原图、分割结果、叠加效果
